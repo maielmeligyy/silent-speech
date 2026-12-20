@@ -1,0 +1,9 @@
+.smoke-*/
+node_modules/
+.env*
+recordings/
+exports/
+*.local.json
+*.webm
+*.mp4
+*.csv
